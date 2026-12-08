@@ -1,3 +1,5 @@
+[한국어](../ko/README.md) | [English](README.md)
+
 # vibe-contrib
 
 **Contribute to open source without writing code.**
@@ -11,6 +13,21 @@ To lower these barriers, we propose a concept called **vibe-contrib**.
 vibe-contrib is an approach to open-source contribution that allows people to participate with the assistance of AI agents, without requiring prior software engineering knowledge or programming skills.
 
 You do not need to write code yourself. You can get started by describing a problem you want to solve or a feature you would like to see in natural language.
+
+## Contribution Flow
+
+```mermaid
+flowchart TD
+    A[Contributor describes an idea or issue] --> B[Technical Speedwagon bot]
+    B --> C[AI agent analyzes the request]
+    C --> D[Code changes and tests]
+    D --> E[Pull Request submitted]
+    E --> F[Project review]
+    F --> G{Accepted?}
+    G -->|Yes| H[Merged into the project]
+    G -->|Changes requested| I[Feedback and revision]
+    I --> C
+```
 
 ## How to Participate
 
