@@ -14,20 +14,9 @@ vibe-contrib is an approach to open-source contribution that allows people to pa
 
 You do not need to write code yourself. You can get started by describing a problem you want to solve or a feature you would like to see in natural language.
 
-## Contribution Flow
+## How it works
 
-```mermaid
-flowchart TD
-    A[Contributor describes an idea or issue] --> B[Technical Speedwagon bot]
-    B --> C[AI agent analyzes the request]
-    C --> D[Code changes and tests]
-    D --> E[Pull Request submitted]
-    E --> F[Project review]
-    F --> G{Accepted?}
-    G -->|Yes| H[Merged into the project]
-    G -->|Changes requested| I[Feedback and revision]
-    I --> C
-```
+![vibe-contrib workflow](../images/vibe-contrib-workflow-en.svg)
 
 ## How to Participate
 
