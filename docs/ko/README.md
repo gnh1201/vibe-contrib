@@ -1,6 +1,6 @@
-[English](../en/README.md) | [한국어](README.md)
-
 # vibe-contrib
+
+[English](../en/README.md) | [한국어](README.md)
 
 **코드를 작성하지 않고도 오픈소스에 기여할 수 있습니다.**
 
