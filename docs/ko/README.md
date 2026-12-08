@@ -35,7 +35,7 @@ flowchart TD
 
 ### 1. Catswords OSS Discord에 접속하기
 
-Catswords OSS 커뮤니티 Discord에 접속합니다.
+[Catswords OSS Discord 커뮤니티에 참여하기](https://discord.gg/FwSSzdC)
 
 ### 2. Technical Speedwagon 봇에게 요청하기
 
@@ -74,7 +74,7 @@ vibe-contrib는 다음과 같은 가치를 지향합니다.
 참여 및 문의사항은 다음 채널을 이용해 주세요.
 
 - 이메일: [oss@catswords.re.kr](mailto:oss@catswords.re.kr)
-- Discord: Catswords OSS 커뮤니티
+- Discord: [Catswords OSS 커뮤니티](https://discord.gg/FwSSzdC)
 
 ---
 
