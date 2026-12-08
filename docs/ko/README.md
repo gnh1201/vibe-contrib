@@ -14,20 +14,9 @@ vibe-contrib는 소프트웨어 공학 지식이나 프로그래밍 능력이 �
 
 여러분은 코드를 직접 작성할 필요가 없습니다. 해결하고 싶은 문제나 추가하고 싶은 기능을 자연어로 설명하는 것만으로 시작할 수 있습니다.
 
-## 참여 흐름
+## 작동 방식
 
-```mermaid
-flowchart TD
-    A[참여자가 아이디어 또는 문제 설명] --> B[Technical Speedwagon 봇]
-    B --> C[AI 에이전트가 요청 분석]
-    C --> D[코드 변경 및 테스트]
-    D --> E[Pull Request 제출]
-    E --> F[프로젝트 검토]
-    F --> G{승인 여부}
-    G -->|승인| H[프로젝트에 병합]
-    G -->|수정 필요| I[피드백 및 보완]
-    I --> C
-```
+![vibe-contrib 작동 방식](../images/vibe-contrib-workflow-ko.svg)
 
 ## 참여 방법
 
