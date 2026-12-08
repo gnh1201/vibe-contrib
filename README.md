@@ -1,6 +1,6 @@
-[한국어](docs/ko/README.md) | [English](docs/en/README.md)
-
 # vibe-contrib
+
+[한국어](docs/ko/README.md) | [English](docs/en/README.md)
 
 **Your ideas can become open-source contributions — even if you don't write code.**
 
