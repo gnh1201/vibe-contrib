@@ -23,7 +23,7 @@ flowchart TD
 
 ## Get involved
 
-1. Join the Catswords OSS community on Discord.
+1. Join the [Catswords OSS community on Discord](https://discord.gg/FwSSzdC).
 2. Ask the **Technical Speedwagon** bot to fix a bug or implement a feature in [WelsonJS](https://github.com/gnh1201/welsonjs) or another Catswords OSS project.
 3. Include your GitHub ID if you have one.
 4. The bot will work on the request and submit a Pull Request to the relevant project.
@@ -38,7 +38,7 @@ You can participate without first learning how to code or studying software engi
 ## Contact
 
 - Email: [oss@catswords.re.kr](mailto:oss@catswords.re.kr)
-- Discord: Catswords OSS community
+- Discord: [Catswords OSS community](https://discord.gg/FwSSzdC)
 
 ---
 
