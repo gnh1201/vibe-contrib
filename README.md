@@ -1,8 +1,25 @@
+[한국어](docs/ko/README.md) | [English](docs/en/README.md)
+
 # vibe-contrib
 
 **Your ideas can become open-source contributions — even if you don't write code.**
 
 vibe-contrib is an AI-assisted approach to open-source contribution. It lowers the barrier to participation by allowing people to describe bugs, improvements, and feature ideas in natural language, while an AI agent helps turn those requests into code changes and Pull Requests.
+
+## How it works
+
+```mermaid
+flowchart TD
+    A[Contributor shares an idea or problem] --> B[Technical Speedwagon bot]
+    B --> C[AI agent analyzes the request]
+    C --> D[Code changes and tests]
+    D --> E[Pull Request submitted]
+    E --> F[Project review]
+    F --> G{Accepted?}
+    G -->|Yes| H[Merged into the project]
+    G -->|No| I[Feedback or revision]
+    I --> C
+```
 
 ## Get involved
 
