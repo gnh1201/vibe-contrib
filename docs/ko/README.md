@@ -16,7 +16,7 @@ vibe-contrib는 소프트웨어 공학 지식이나 프로그래밍 능력이 �
 
 ## 작동 방식
 
-![vibe-contrib 작동 방식](../images/vibe-contrib-workflow-ko.svg)
+![vibe-contrib 작동 방식](../images/vibe-contrib-workflow-ko-v2.svg)
 
 ## 참여 방법
 
