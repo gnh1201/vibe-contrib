@@ -8,18 +8,7 @@ vibe-contrib is an AI-assisted approach to open-source contribution. It lowers t
 
 ## How it works
 
-```mermaid
-flowchart TD
-    A[Contributor shares an idea or problem] --> B[Technical Speedwagon bot]
-    B --> C[AI agent analyzes the request]
-    C --> D[Code changes and tests]
-    D --> E[Pull Request submitted]
-    E --> F[Project review]
-    F --> G{Accepted?}
-    G -->|Yes| H[Merged into the project]
-    G -->|No| I[Feedback or revision]
-    I --> C
-```
+![vibe-contrib workflow](docs/images/vibe-contrib-workflow-en.svg)
 
 ## Get involved
 
