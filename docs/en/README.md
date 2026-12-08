@@ -35,7 +35,7 @@ You can get started in three steps.
 
 ### 1. Join Catswords OSS Discord
 
-Join the Catswords OSS community on Discord.
+[Join the Catswords OSS community on Discord](https://discord.gg/FwSSzdC).
 
 ### 2. Make a Request to the Technical Speedwagon Bot
 
@@ -74,7 +74,7 @@ vibe-contrib promotes the following values:
 For questions or assistance, please contact us through:
 
 - Email: [oss@catswords.re.kr](mailto:oss@catswords.re.kr)
-- Discord: Catswords OSS community
+- Discord: [Catswords OSS community](https://discord.gg/FwSSzdC)
 
 ---
 
